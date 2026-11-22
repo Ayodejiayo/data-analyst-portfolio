@@ -43,6 +43,9 @@ This project examined 1,000 road accident records to explore differences in acci
 - Overcast weather accounted for 22.4%.
 - Light Snow accounted for 10.4%.
 - The Severity 3 proportion was approximately 39.0% for Clear weather, 30.8% for Overcast, and 42.3% for Light Snow.
+### Accident Frequency by Weather
+![Accident Frequency by Weather](Picture1.png)
+![Accident Frequency by Weather](Picture2.png)
 
 **Limitations:**
 
