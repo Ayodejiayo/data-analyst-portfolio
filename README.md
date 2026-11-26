@@ -56,21 +56,6 @@ The analysis used the first 1,000 records rather than a random sample. The resul
 - [Excel Analysis Workbook](Road-Accident-Analysis/Road_Accident_Weather_Analysis.xlsx)
 - [Written Analysis Report](Road-Accident-Analysis/Road_Accident_Weather_Analysis_Report.docx)
 - [Project Folder](Road-Accident-Analysis/)
-### 2. Sales Performance Analysis
-
-**Status:** Planned
-
-This future project will explore sales trends, revenue, and product performance to identify useful business insights.
-
-## Career Goals
-
-My goal is to become a skilled data analyst who can help organizations make data-driven decisions.
-
-I plan to continue developing my technical skills, completing practical projects, and improving my ability to communicate analytical findings.
-
-## Portfolio Updates
-
-I will update this repository as I complete new projects and develop additional skills.
 ---
 
 ## Project 2: Bike Sales and Customer Profitability Analysis
@@ -105,4 +90,17 @@ Analyzed bike sales data using Microsoft Excel to identify the countries and cus
 - [View Full Project](Bike-Sales-Analysis/README.md)
 - [Excel Workbook](Bike-Sales-Analysis/Bike_Sales_Analysis.xlsx)
 - [Detailed Analysis Report](Bike-Sales-Analysis/Bike_Sales_Analysis_Report.docx)
+
+
+## Career Goals
+
+My goal is to become a skilled data analyst who can help organizations make data-driven decisions.
+
+I plan to continue developing my technical skills, completing practical projects, and improving my ability to communicate analytical findings.
+
+## Portfolio Updates
+
+I will update this repository as I complete new projects and develop additional skills.
+---
+
 
