@@ -71,3 +71,38 @@ I plan to continue developing my technical skills, completing practical projects
 ## Portfolio Updates
 
 I will update this repository as I complete new projects and develop additional skills.
+---
+
+## Project 2: Bike Sales and Customer Profitability Analysis
+
+### Overview
+
+Analyzed bike sales data using Microsoft Excel to identify the countries and customer segments contributing the highest total profit.
+
+### Tools and Skills
+
+- Microsoft Excel
+- Data Cleaning (TRIM)
+- PivotTables
+- Data Filtering and Sorting
+- Customer Segmentation
+- Data Visualization
+- Business Reporting
+
+### Key Findings
+
+- Total profit across six countries was $163,508.
+- The United States generated the highest profit of $60,370.
+- Adults aged 35–64 contributed 77.41% of US profit.
+- Female customers contributed 63.46% of profit among US adults aged 35–64.
+
+### Visualization
+
+![Total Profit by Country](Bike-Sales-Analysis/Profit_by_Country.png)
+
+### Project Links
+
+- [View Full Project](Bike-Sales-Analysis/README.md)
+- [Excel Workbook](Bike-Sales-Analysis/Bike_Sales_Analysis.xlsx)
+- [Detailed Analysis Report](Bike-Sales-Analysis/Bike_Sales_Analysis_Report.docx)
+
