@@ -91,6 +91,51 @@ Analyzed bike sales data using Microsoft Excel to identify the countries and cus
 - [Excel Workbook](Bike-Sales-Analysis/Bike_Sales_Analysis.xlsx)
 - [Detailed Analysis Report](Bike-Sales-Analysis/Bike_Sales_Analysis_Report.docx)
 
+---
+
+## Project 3: Bike Sales and Revenue Visualization Analysis
+
+### Overview
+
+Analyzed bike sales data from 2017 to 2021 using Microsoft Excel to evaluate financial performance, customer demographics, product revenue contribution and profitability across six countries.
+
+### Tools and Skills
+
+- Microsoft Excel
+- PivotTables and PivotCharts
+- Exploratory Data Analysis
+- Financial Trend Analysis
+- Profit Margin Calculation
+- Customer Segmentation
+- Correlation Analysis
+- Linear Trendline and R-squared Interpretation
+- Data Visualization and Storytelling
+
+### Key Findings
+
+- Total revenue was $95,176,318.
+- Total profit was $42,126,410.
+- Overall profit margin was 44.26%.
+- Bikes contributed 72.72% of total revenue.
+- Canada recorded the highest profit margin of 47.37%.
+- Adults aged 35–64 contributed 49.72% of total revenue.
+- Revenue and profit demonstrated a strong positive linear relationship across five annual observations, with an R-squared value of 0.9878.
+
+### Visualizations
+
+#### Annual Revenue and Profit Trends
+
+![Annual Revenue and Profit](Bike-Sales-Visualization-Analysis/Revenue%20and%20Profit%20by%20Year.png)
+
+#### Profit Margin by Country
+
+![Profit Margin by Country](Bike-Sales-Visualization-Analysis/Profit_margin_by_Country.png)
+
+### Project Files
+
+- [View Full Project](Bike-Sales-Visualization-Analysis/README.md)
+- [Excel Analysis Workbook](Bike-Sales-Visualization-Analysis/Bike_Sales_Visualizations_Analysis.xlsx)
+- [Detailed Analysis Report](Bike-Sales-Visualization-Analysis/Bike_Sales_Visualization_Analysis_Report.docx)
 
 ## Career Goals
 
