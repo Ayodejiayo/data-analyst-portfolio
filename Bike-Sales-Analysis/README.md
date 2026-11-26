@@ -44,15 +44,15 @@ The analysis was completed as part of the Cisco Networking Academy Data Analytic
 
 ### 1. Total Profit by Country
 
-![Profit by Country](Profit_By_Country.png)
+![Profit by Country](Profit_by_Country.png)
 
 ### 2. Profit by Age Group in the United States
 
-![Profit by Age Group](Profit_By_Age_Group.png)
+![Profit by Age Group](profit%20by%20Age%20group.png)
 
 ### 3. Profit by Gender Among US Adults
 
-![Profit by Gender](Profit_By_Gender.png)
+![Profit by Gender](Profit%20by%20gender.png)
 
 ## Business Recommendations
 
