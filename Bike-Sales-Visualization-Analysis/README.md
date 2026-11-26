@@ -119,9 +119,10 @@ The linear trendline produced an R-squared value of 0.9878, indicating that appr
 - A high R-squared value does not establish causation or guarantee future performance.
 - The analysis does not establish the underlying causes of changes in revenue or profit.
 
+
 ## Project Files
 
-- [Excel Analysis Workbook](Bike_Sales_Visualization_Analysis.xlsx)
+- [Excel Analysis Workbook](Bike_Sales_Visualizations_Analysis.xlsx)
 - [Detailed Analysis Report](Bike_Sales_Visualization_Analysis_Report.docx)
 
 ## Conclusion
