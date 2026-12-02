@@ -136,6 +136,32 @@ Analyzed bike sales data from 2017 to 2021 using Microsoft Excel to evaluate fin
 - [View Full Project](Bike-Sales-Visualization-Analysis/README.md)
 - [Excel Analysis Workbook](Bike-Sales-Visualization-Analysis/Bike_Sales_Visualizations_Analysis.xlsx)
 - [Detailed Analysis Report](Bike-Sales-Visualization-Analysis/Bike_Sales_Visualization_Analysis_Report.docx)
+### Project 4: Hollywood Movie Performance and Profitability Analysis
+
+**Tool:** Tableau Public
+
+**Project Overview:**
+Analyzed Hollywood movie performance to identify trends in audience ratings, worldwide revenue, and profitability using interactive dashboards and data visualizations.
+
+**Key Findings:**
+- A Dangerous Method achieved the highest audience rating in 2011 at 89%.
+- The Twilight Saga: New Moon recorded the highest worldwide gross in the dataset.
+- Fireproof achieved the highest profitability value of 66.93.
+- High revenue does not necessarily translate into high profitability.
+
+**Skills Demonstrated:**
+- Tableau Public
+- Interactive Dashboard Development
+- Data Visualization
+- Top N Analysis
+- Context Filters
+- Business Intelligence
+- Data Interpretation
+
+**[View Full Project](https://github.com/Ayodejiayo/Hollywood-Movie-Analysis)**
+
+---
+
 
 ## Career Goals
 
