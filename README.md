@@ -1,30 +1,50 @@
-# Data Analyst Portfolio
+# Data Analytics Portfolio
 
 ## About Me
 
-Welcome to my Data Analyst Portfolio!
+I am a Civil Engineering graduate and aspiring Data Analyst
+with a passion for data-driven decision-making, analytical
+problem-solving and continuous learning.
 
-I am an aspiring data analyst developing practical skills in data cleaning, data analysis, visualization, and reporting.
-
-I enjoy exploring datasets, identifying patterns, and presenting findings that can support informed decision-making.
-
-This portfolio showcases my learning journey and practical data analytics projects.
+I have completed the Cisco Networking Academy Data Analytics
+Essentials course and continue to develop my practical skills
+through independent data analytics projects.
 
 ## Technical Skills
 
-- **Microsoft Excel:** Data analysis, PivotTables, charts, and basic data cleaning
-- **Power Query:** Importing and transforming data
-- **Data Visualization:** Creating charts to communicate findings
-- **Data Analysis:** Exploring patterns, trends, and relationships
-- **Reporting:** Documenting findings, conclusions, and recommendations
+- Microsoft Excel
+- Power Query
+- Tableau
+- SQL Fundamentals
+- Data Cleaning and Transformation
+- Exploratory Data Analysis (EDA)
+- Descriptive Statistics
+- Data Visualization
+- Interactive Dashboard Development
+- KPI Analysis and Business Reporting
+## Certifications
 
-### Skills I Am Currently Developing
+- Data Analytics Essentials — Cisco Networking Academy
 
-- SQL
-- Power BI
-- Statistics
-- Python
+## Currently Learning
 
+- Intermediate SQL
+- Advanced Excel
+- Tableau
+- Statistical Analysis
+- Business Intelligence
+
+## Career Objective
+
+Seeking entry-level opportunities in data analytics,
+business intelligence and related analytical fields
+where I can apply my technical and problem-solving
+skills to support data-driven decision-making.
+
+## Connect With Me
+
+[GitHub](https://github.com/Ayodejiayo)
+- 
 ## My Projects
 
 ### 1. Road Accident and Weather Analysis
@@ -160,6 +180,20 @@ Analyzed Hollywood movie performance to identify trends in audience ratings, wor
 
 **[View Full Project](https://github.com/Ayodejiayo/Hollywood-Movie-Analysis)**
 
+### Project 5: PrimeMart Retail Sales Performance Analysis
+
+**Tool:** Microsoft Excel
+
+Analyzed six months of retail sales data to evaluate revenue,
+profitability, product performance and sales trends.
+
+Key results:
+- Total revenue: ₦11,217,100
+- Gross profit: ₦3,933,100
+- Gross profit margin: 35.06%
+- Total transactions: 120
+
+[View Complete Project](https://github.com/Ayodejiayo/PrimeMart-Sales-Analysis)
 ---
 
 
