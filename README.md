@@ -22,6 +22,11 @@ through independent data analytics projects.
 - Data Visualization
 - Interactive Dashboard Development
 - KPI Analysis and Business Reporting
+- Power Query and data transformation
+- Advance Excel Function
+- Customer segmentation and Pareto analysis
+- Financial performance analysis
+- Data reconciliation
 ## Certifications
 
 - Data Analytics Essentials — Cisco Networking Academy
@@ -195,6 +200,28 @@ Key results:
 
 [View Complete Project](https://github.com/Ayodejiayo/PrimeMart-Sales-Analysis)
 ---
+
+### Project 6. BuildPro Supply & Distribution – Advanced Excel Analysis
+
+An end-to-end business intelligence project analysing sales, 
+profitability, customer segmentation, logistics and branch performance.
+
+**Skills demonstrated:**
+- Advanced Excel formulas and dynamic arrays
+- Data cleaning, validation and reconciliation
+- Power Query and M language
+- Data merging, unpivoting and aggregation
+- Customer segmentation and Pareto analysis
+- Financial and logistics performance analysis
+- Interactive dashboards, PivotTables and slicers
+
+**Key findings:**
+- ₦213.11 million in recognized revenue
+- ₦53.95 million in gross profit
+- 25.32% overall profit margin
+- 30.71% revenue target attainment
+
+[View Project](https://github.com/Ayodejiayo/BuildPro-Advanced-Excel-Analysis)
 
 
 ## Career Goals
